@@ -1,0 +1,13 @@
+[package]
+name = "diffguard-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Native command-line interface and MCP stdio server for DiffGuard"
+
+[[bin]]
+name = "diffguard"
+path = "src/main.rs"
+
+[dependencies]
+diffguard-core = { path = "../diffguard-core" }

@@ -1,0 +1,12 @@
+[package]
+name = "diffguard-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Zero-import WebAssembly bindings for DiffGuard"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+diffguard-core = { path = "../diffguard-core" }

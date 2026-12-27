@@ -1,0 +1,43 @@
+{
+  "name": "diffguard",
+  "version": "0.1.0",
+  "description": "AI Code Review, Hallucination & Secret Gate for unified git diffs (Pure Rust + Zero-Import WASM + MCP)",
+  "type": "module",
+  "license": "MIT",
+  "main": "./js/index.mjs",
+  "exports": {
+    ".": "./js/index.mjs"
+  },
+  "bin": {
+    "diffguard": "./bin/diffguard.mjs",
+    "diffguard-mcp": "./bin/diffguard-mcp.mjs"
+  },
+  "files": [
+    "wasm/diffguard.wasm",
+    "js/index.mjs",
+    "bin/diffguard.mjs",
+    "bin/diffguard-mcp.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node ./js/e2e_verify.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-code-review",
+    "git-diff",
+    "secret-scanner",
+    "hallucination-detection",
+    "mcp",
+    "model-context-protocol",
+    "sarif",
+    "wasm",
+    "pre-commit",
+    "claude-code",
+    "antigravity",
+    "cursor"
+  ]
+}
