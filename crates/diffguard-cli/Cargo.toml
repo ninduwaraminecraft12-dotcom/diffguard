@@ -3,7 +3,10 @@ name = "diffguard-cli"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-description = "Native command-line interface and MCP stdio server for DiffGuard"
+description.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
 
 [[bin]]
 name = "diffguard"

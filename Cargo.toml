@@ -10,7 +10,10 @@ members = [
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/diffguard/diffguard"
+description = "Zero-dependency AI code review gate blocking secret leaks, phantom dependencies, and unsafe stubs"
+repository = "https://github.com/ninduwaraminecraft12-dotcom/diffguard"
+keywords = ["ai-agents","code-review","security","sarif","wasm"]
+categories = ["command-line-utilities","development-tools"]
 
 [profile.release]
 opt-level = 3

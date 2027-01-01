@@ -1,5 +1,7 @@
 # DiffGuard
 
+[![CI](https://github.com/ninduwaraminecraft12-dotcom/diffguard/actions/workflows/ci.yml/badge.svg)](https://github.com/ninduwaraminecraft12-dotcom/diffguard/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![Zero Dependencies](https://img.shields.io/badge/dependencies-zero%20(std%20only)-brightgreen.svg)
+
 > **Deterministic AI Code Review, Hallucination & Secret Gate for Unified Git Diffs**  
 > *100% Pure Rust (`std` only, 0 external crates) • Zero-Import WebAssembly • Native CLI • OASIS SARIF 2.1.0 • Model Context Protocol (MCP) Server*
 

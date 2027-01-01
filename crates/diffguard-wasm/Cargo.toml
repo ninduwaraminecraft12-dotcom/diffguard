@@ -3,7 +3,10 @@ name = "diffguard-wasm"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-description = "Zero-import WebAssembly bindings for DiffGuard"
+description.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
 
 [lib]
 crate-type = ["cdylib"]

@@ -3,7 +3,9 @@ name = "diffguard-core"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+description.workspace = true
+keywords.workspace = true
+categories.workspace = true
 repository.workspace = true
-description = "Zero-dependency core unified diff parser, hallucination & secret detectors, SARIF 2.1.0 exporter, and MCP engine for DiffGuard"
 
 [dependencies]
